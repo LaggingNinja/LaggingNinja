@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi there! I'm a developer with a passion for solving problems and building efficient, <br>user-friendly software. <br><br>My experience spans across front-end and back-end technologies, <br>with a particular focus on Vue.js, C#, JavaScript, and MSSQL. <br><br>I enjoy working on UI/UX improvements, API integrations, and data management.<br><br>Currently, I’m exploring automation and AI-powered solutions to optimize workflows, <br>like document processing and data analysis.<br><br>Feel free to explore my repositories and reach out if you'd like to collaborate or chat!
+Hi there! I'm a developer with a passion for solving problems and building efficient, <br>user-friendly software. <br><br>My experience spans across front-end and back-end technologies, <br>with a particular focus on Vue.js, C#, JavaScript, and MSSQL. <br><br>I enjoy working on UI/UX improvements, API integrations, and data management.<br><br>Currently, I’m exploring automation and AI-powered solutions to optimize workflows, <br>like document processing and data analysis.<br><br>Feel free to explore my repositories and reach out if you'd like to collaborate or chat!<br><br> Connect with me: ![ProShenStudios](https://proshenstudios.site)
 
 
 ## 🌐 Socials:
